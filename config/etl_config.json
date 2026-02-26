@@ -1,0 +1,15 @@
+{
+  "app_name": "EcommerceETL",
+  "data_paths": {
+    "raw_sales": "data/raw/sales_transactions.json",
+    "raw_customers": "data/raw/customers.json",
+    "raw_products": "data/raw/products.json",
+    "bronze_output": "data/processed/bronze",
+    "silver_output": "data/processed/silver",
+    "gold_output": "data/processed/gold"
+  },
+  "spark_config": {
+    "spark.sql.shuffle.partitions": "2",
+    "spark.default.parallelism": "2"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "product_id": "PROD001",
+    "product_name": "Wireless Mouse",
+    "category": "Electronics",
+    "brand": "TechGear",
+    "cost_price": 20.0
+  },
+  {
+    "product_id": "PROD002",
+    "product_name": "Laptop Stand",
+    "category": "Accessories",
+    "brand": "ErgoDesk",
+    "cost_price": 100.0
+  },
+  {
+    "product_id": "PROD003",
+    "product_name": "USB Cable",
+    "category": "Electronics",
+    "brand": "ConnectPro",
+    "cost_price": 10.0
+  },
+  {
+    "product_id": "PROD004",
+    "product_name": "Keyboard",
+    "category": "Electronics",
+    "brand": "TechGear",
+    "cost_price": 50.0
+  }
+]
